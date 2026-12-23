@@ -1,4 +1,5 @@
 import axios from "axios";
+import { localApi } from "./localStore.js";
 
 const getBaseUrl = () => {
   let url = (import.meta.env.VITE_API_URL || "").trim();
@@ -10,18 +11,18 @@ const getBaseUrl = () => {
   return url;
 };
 
-const api = axios.create({
+const httpApi = axios.create({
   baseURL: getBaseUrl(),
   timeout: 32000,
 });
 
-api.interceptors.request.use((config) => {
+httpApi.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
   if (token) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });
 
-api.interceptors.response.use(
+httpApi.interceptors.response.use(
   (res) => res,
   (err) => {
     if (err.response?.status === 401) {
@@ -36,5 +37,7 @@ api.interceptors.response.use(
   },
 
 );
+
+const api = import.meta.env.VITE_STORAGE_MODE === "local" ? localApi : httpApi;
 
 export default api;
