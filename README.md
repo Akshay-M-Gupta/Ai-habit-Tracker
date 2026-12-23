@@ -1,5 +1,8 @@
 # AI Habit Tracker
 
+![Status](https://img.shields.io/badge/Status-Application%20Source-blue) ![React](https://img.shields.io/badge/Tech-React-informational) ![Express](https://img.shields.io/badge/Tech-Express-informational) ![MongoDB](https://img.shields.io/badge/Tech-MongoDB-informational) ![Gemini](https://img.shields.io/badge/Tech-Gemini-informational)
+
+[Repository](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker) · [Issues](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker/issues) · [Developer](https://github.com/Akshay-M-Gupta)
 React, Express and MongoDB habit tracker with streaks, check-ins, a 90-day heatmap and optional Gemini coaching.
 
 ## Run locally
@@ -50,3 +53,32 @@ Developed by **Akshay**.
 ## User experience
 
 The responsive interface includes a daily progress dashboard, pending/completed habit filters, habit starter templates, daily or flexible weekly scheduling, keyboard-accessible dialogs, mobile account settings, password visibility controls, global AI coaching, and an About page showing the technology stack.
+
+## Project highlights
+
+- Track daily habits, check-ins, streaks and a 90-day activity heatmap.
+- Organize habits with daily or weekly targets and progress summaries.
+- Use optional Google Gemini coaching, with separately labelled fallback summaries.
+- Register and sign in using JWT-based authentication.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[React dashboard] --> B[Express REST API]
+    B --> C[(MongoDB)]
+    B --> D[Optional Gemini coaching]
+```
+
+| Directory | Purpose |
+| --- | --- |
+| `frontend/` | React interface and Vite tooling |
+| `backend/` | Express API, MongoDB models, authentication and coaching |
+| `backend/.env.example` | Safe example of backend configuration |
+| `frontend/.env.example` | Example frontend configuration |
+| `netlify.toml` | Hosting and functions configuration |
+| `setup.mjs` | Local setup script |
+
+## Feedback
+
+[Report a bug or request a feature](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker/issues). Include steps to reproduce, expected behavior and the environment. Never include credentials, tokens or personal habit data.
