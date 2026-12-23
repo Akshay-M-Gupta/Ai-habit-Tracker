@@ -2,8 +2,26 @@
 
 ![Status](https://img.shields.io/badge/Status-Application%20Source-blue) ![React](https://img.shields.io/badge/Tech-React-informational) ![Express](https://img.shields.io/badge/Tech-Express-informational) ![MongoDB](https://img.shields.io/badge/Tech-MongoDB-informational) ![Gemini](https://img.shields.io/badge/Tech-Gemini-informational)
 
-[Repository](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker) · [Issues](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker/issues) · [Developer](https://github.com/Akshay-M-Gupta)
-React, Express and MongoDB habit tracker with streaks, check-ins, a 90-day heatmap and optional Gemini coaching.
+[Repository](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker) · [Live Demo](https://ai-habit-tracker-akshay.onrender.com/) · [Issues](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker/issues) · [Developer](https://github.com/Akshay-M-Gupta)
+
+React, Express and MongoDB habit tracker with streaks, check-ins, a 90-day heatmap and optional Gemini coaching (also deployable in browser-local `VITE_STORAGE_MODE=local` mode).
+
+## Step-by-Step Walkthrough & Live Outputs
+
+### Step 1 — Landing Page & Overview
+Hero overview highlighting daily routines, check-ins, streaks, and AI coaching in a clean Light/Dark theme interface.
+
+![AI Habit Tracker Landing Page](docs/screenshots/01-landing.png)
+
+### Step 2 — Daily Habit Dashboard & Check-Ins
+Track active habits (`Read 20 Pages`, `Mindful Breathing`, `Morning Walk`), mark daily check-ins complete, monitor streaks and completion percentage, and get habit suggestions from the Habit Coach.
+
+![AI Habit Tracker Daily Dashboard](docs/screenshots/02-dashboard.png)
+
+### Step 3 — Weekly Insights & Analytics
+View weekly completion KPIs, daily/weekly comparison charts, habit performance progress bars, and local/Gemini coaching reports.
+
+![AI Habit Tracker Weekly Insights](docs/screenshots/03-insights.png)
 
 ## Run locally
 
